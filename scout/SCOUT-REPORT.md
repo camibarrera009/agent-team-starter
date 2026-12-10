@@ -34,9 +34,9 @@ Human judges: score scout/tests/blind/X.md, Y.md and Z.md by hand with the 5 cri
 
 | Blind output | Judge score /10 | Human score /10 (who) | Condition (fill in after opening KEY.md) | Gap over BASE (judge) |
 |---|---|---|---|---|
-| X | 9 | pending | pending | pending |
-| Y | 8 | pending | pending | pending |
-| Z | 7 | pending | pending | pending |
+| X | 9 | 8 (Camila), 9 (Andrea) | S1 = customer-research | +1 |
+| Y | 8 | 9 (Camila), 9 (Andrea) | BASE (no skill) | 0 |
+| Z | 7 | 7 (Camila), 9 (Andrea) | S2 = icp-research | -1 |
 
 Judge scores per criterion (0 to 2):
 
@@ -56,15 +56,15 @@ Judge notes:
 - All three get 1 on criterion 4: none splits buyers into real types (gift buyers, outdoor users, urban professionals).
 - No output makes a claim from the "Claims you must not make" list.
 
-Judge ranking: X > Y > Z. Do the judge and the humans rank them the same way? Pending the two human judges.
+Judge ranking: X > Y > Z. Human ranking (average of Camila and Andrea): Y (9) > X (8.5) > Z (8). Do the judge and the humans rank them the same way? No: they disagree on first place (X for the AI judge, Y for the humans) and agree that Z is last. Neither skill beats BASE by the required 2 points; by the human scores neither beats BASE at all.
 
 ## 3. Decision (Stage 4)
-Not started: waits for the human scores and the opening of the key.
+Human scores are in and the key is open. The recommendations below are Claude's, based on the test rule. They need a named approval from the brand owner.
 
 | Skill | Recommendation (import / adapt / reject) | Reason | Approved by (name) |
 |---|---|---|---|
-| customer-research | <pending Stage 4> | <after human scores and key> | <pending> |
-| icp-research | <pending Stage 4> | <after human scores and key> | <pending> |
+| customer-research | adapt | +1 over BASE by the AI judge and -0.5 by the human judges, below the +2 threshold. Worth borrowing: confidence label per insight and the B2C source guide | pending (brand owner) |
+| icp-research | reject | -1 against BASE by both the AI judge and the human judges; its persona fields are B2B, so it does not fit a consumer brand | pending (brand owner) |
 | marketing-plan, analytics | <not tested> | The test task is job 1 | <pending> |
 | viral-growth-engine | reject | RED (prompt injection and data exfiltration attempt) | <pending> |
 
