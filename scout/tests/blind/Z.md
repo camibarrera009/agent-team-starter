@@ -1,69 +1,68 @@
-# Trabajo 1 · Investigación: por qué una agencia contrataría a un instituto mediano
+# Ecoalf Spain: three audience insights for a January first-purchase campaign
 
-**Marca:** IdeasActionLab. **Mercado:** Europa. **Objetivo:** al menos 10 leads de agencias de publicidad y comunicación con 3.000 € en enero, durante 4 semanas.
+**Audience:** urban adults in Spain aged 28 to 45 who care about sustainability and will pay more for durable, well-designed clothes (brand/BRAND.md).
+**Campaign:** 4 weeks in January, right after the gift season, 3,000 euros (illustrative), objective: first purchases from new customers.
+**Comparison set:** fast-fashion brands and mainstream outdoor brands such as Patagonia.
 
-**Nota de método.** No hay datos de clientes, de agencias ni de mercado sobre IdeasActionLab más allá de `brand/BRAND.md`. Los tres insights son hipótesis. Cada uno lleva su nivel de confianza y lo que haría falta para subirlo. No se compara a IdeasActionLab con Ipsos, GfK o Kantar en precio ni en calidad, porque no hay fuente que lo permita. El insight describe lo que valora la agencia, no una ventaja sobre nadie.
-
----
-
-## Insight 1: la agencia compra investigación contra reloj, y la velocidad le importa más que el tamaño del proveedor
-
-- **Insight:** una agencia contrata estudios para cerrar una propuesta o defender una decisión ante su cliente, así que valora más un proveedor que entra en su calendario que uno con más marca.
-- **Evidencia:**
-  - **Fuente nombrable:** el claim de la web de IdeasActionLab habla de "Investigación de mercados ágil con precisión metodológica y resultados accionables" (https://www.ideasactionlab.com, consultado el 10 dic 2026). Es el posicionamiento de la marca, no una prueba de lo que busca el cliente.
-  - **Ilustrativo:** (ilustrativo) los plazos de una agencia vienen del brief y de la fecha del pitch, no del calendario del instituto. No tengo fuente que cuantifique esos plazos.
-  - **Confianza: baja.** Es una sola fuente, y es de la propia marca.
-- **Implicación para la campaña (10 leads, 3.000 €):**
-  - **Mensaje:** el titular de los anuncios y de la landing es "agilidad" con el claim de la web, y la pieza muestra un recorrido "brief a decisión". Sin promesas de plazos, porque BRAND.md las prohíbe.
-  - **Canal:** el dinero va a LinkedIn y a búsqueda de pago dirigida a roles de estrategia y cuentas. No se usa TikTok ni medios offline, según BRAND.md.
-  - **KPI (R1):** coste por lead = gasto total / leads cualificados. Objetivo: 300 € por lead (ilustrativo), que sale de repartir los 3.000 € entre 10 leads, sin ser una promesa.
-- **Pregunta de validación (enero):** en la primera llamada con cada lead, preguntar "¿qué plazo tenía tu último estudio externo y qué lo hizo difícil?". Si al menos 5 de los primeros 10 leads citan el plazo o la rapidez como fricción, la hipótesis se sostiene.
+Evidence rules used below: Ecoalf facts come only from ecoalf.com as recorded in brand/BRAND.md (consulted 10 Dec 2026). Anything about shopper behaviour, fast fashion or Patagonia is a hypothesis and is marked `(illustrative)`. No price comparison with competitors is made.
 
 ---
 
-## Insight 2: la agencia no compra datos, compra algo que pueda presentar a su cliente y sobre lo que se pueda decidir
+## Insight 1: A Spanish buyer who is tired of throwaway clothes wants proof of where the material comes from, and Ecoalf can show it with a specific number.
 
-- **Insight:** el entregable es lo que de verdad se compra, así que un informe completo, detallado y en formato fácil de usar pesa más que el nombre del instituto.
-- **Evidencia:**
-  - **Fuente nombrable:** BRAND.md describe la propuesta como "informes completos, detallados y en formatos fáciles para que el usuario tome decisiones". El claim de la web añade "resultados accionables" (https://www.ideasactionlab.com, 10 dic 2026).
-  - **Ilustrativo:** (ilustrativo) la agencia reutiliza los hallazgos en presentaciones a su propio cliente. No hay fuente externa que lo confirme.
-  - **Confianza: baja a media.** Son dos fragmentos de la misma marca que coinciden, pero ninguno es evidencia de demanda.
-- **Implicación para la campaña:**
-  - **Contenido:** el recurso de captación es un ejemplo de formato de informe con datos ficticios, marcado "(ilustrativo)". No se nombran clientes ni se enseñan resultados reales sin permiso escrito, según BRAND.md.
-  - **Formulario:** el imán de leads pide el mínimo de datos: rol, tipo de agencia y email corporativo.
-  - **KPI (R1):** tasa de conversión de la landing = leads / visitas a la landing. Objetivo: 3 % (ilustrativo). Con 3 %, hacen falta unas 333 visitas para 10 leads.
-- **Pregunta de validación (enero):** en la semana 2, hacer A/B de dos titulares, uno de "agilidad" y otro de "informe listo para decidir", y comparar la tasa de conversión. Si el segundo supera al primero por al menos 1 punto (ilustrativo), conviene mover el presupuesto hacia ese mensaje en las semanas 3 y 4.
+**Evidence**
+- Ecoalf's Upcycling the Oceans project (Ecoalf Foundation) has recovered more than 2.1 million kg of waste from the seabed. About 10% of it is plastic, turned into the "Hilo del Mar" yarn used in coats, footwear and accessories. Source: ecoalf.com homepage, consulted 10 Dec 2026.
+- Fast fashion typically speaks about sustainability in general terms, while Ecoalf names a material and a quantity. `(illustrative)`
+- The target buyer has read many vague green claims and distrusts them. `(illustrative)`
 
----
+**Implication for the January campaign**
+- Lead every ad and the landing page with one concrete story: seabed waste becomes Hilo del Mar yarn, becomes the coat, shoe or accessory the buyer is looking at.
+- Use only the published figures (2.1 million kg, about 10% plastic). Add no other impact number and no wording such as "100% sustainable", "zero impact" or "carbon neutral".
+- Spend the 3,000 euros (illustrative) mainly on paid social and search aimed at Spanish audiences interested in sustainability, with Hilo del Mar products as the first thing they see.
 
-## Insight 3: quien decide en la agencia busca un interlocutor que se alinee con la decisión que debe tomar, y no un proveedor genérico
-
-- **Insight:** estrategia y cuentas contratan a quien entiende qué decisión hay detrás de la pregunta, y eso se percibe antes en una conversación directa que en una marca grande.
-- **Evidencia:**
-  - **Fuente nombrable:** BRAND.md identifica al decisor en "estrategia, cuentas" y fija el rigor ("precisión metodológica") como parte de la voz de marca.
-  - **Ilustrativo:** (ilustrativo) un instituto mediano ofrece acceso directo a quien diseña el estudio. Es una suposición mía. No hay dato de IdeasActionLab que la respalde.
-  - **Confianza: baja.** Es la hipótesis menos respaldada de las tres.
-- **Implicación para la campaña:**
-  - **Segmentación:** se segmenta por cargo (estrategia, cuentas) y no por tamaño de agencia.
-  - **Oferta:** el llamado a la acción es "conversación de 20 minutos sobre tu próxima decisión", no "pide presupuesto".
-  - **Evitar:** no se usan frases como "somos los mejores" ni "lo hacemos todo". BRAND.md las excluye.
-  - **KPI (R1):** % de leads con rol de decisión = leads cuyo cargo es estrategia o cuentas / leads totales. Objetivo: 60 % (ilustrativo).
-- **Pregunta de validación (enero):** al cerrar cada llamada, preguntar "¿qué te habría hecho elegir a un instituto grande en vez de a nosotros?". Si 3 o más de los primeros 10 leads dan una razón distinta de la velocidad, el formato o la cercanía, el insight 3 no se sostiene y hay que reformularlo.
+**Validation question (check in January):** Among new visitors, do ads that show the Hilo del Mar story reach a higher first-purchase conversion rate than ads that show the product alone? Run both versions for two weeks each and compare, as an A/B test with an equal split of budget.
 
 ---
 
-## Lo que habría que subir de confianza antes de gastar
+## Insight 2: A buyer who is already suspicious of green marketing trusts Ecoalf more because it can point to an independent certification and a track record in Spain.
 
-| Qué falta | Cómo conseguirlo (sin acceder a nada fuera del repositorio) |
-|---|---|
-| Voz real de agencias | 5 a 10 llamadas con agencias de la red del grupo, con la pregunta de ladder "¿por qué?" (5-why) en cada respuesta. Hay que buscar respuestas que contradigan estas hipótesis, no que las confirmen |
-| Datos de uso de los grandes institutos | Fuentes públicas de los competidores (Ipsos, GfK, Kantar), sin comparar precio ni calidad |
-| Evidencia propia de IdeasActionLab | Permiso escrito para citar algún caso real. Hasta entonces, solo contenido marcado (ilustrativo) |
+**Evidence**
+- In 2018 Ecoalf became the first fashion company in Spain to earn B Corp certification. Source: ecoalf.com homepage, consulted 10 Dec 2026.
+- Ecoalf is a Spanish brand (design, innovation and sustainability). Source: ecoalf.com, About us, consulted 10 Dec 2026.
+- Many new customers in Spain do not yet know what B Corp means, so the label alone does not persuade. `(illustrative)`
+- A mainstream outdoor brand does not have the "first in Spain" claim in the Spanish market. This is a positioning point to check, not a verified fact. `(illustrative)`
 
-## Fuentes (Sources)
+**Implication for the January campaign**
+- Use the "first fashion company in Spain to earn B Corp certification, in 2018" as a trust line in the landing page header, in product-page copy and in the retargeting ads shown to people who visited but did not buy.
+- Say it exactly as published and add nothing about what the certification covers beyond what the certification states. Have the named person who signs the gate approve this wording.
+- Write one plain-language sentence explaining B Corp, so the label is understood by buyers who have never heard of it.
 
-- IdeasActionLab, web oficial, claim de la home: https://www.ideasactionlab.com (consultado el 10 dic 2026, según `brand/BRAND.md`).
-- `brand/BRAND.md` del grupo: objetivo, presupuesto, voz, claims prohibidos y canales fuera de alcance.
-- Competidores citados en BRAND.md: https://www.ipsos.com, https://www.kantar.com, https://www.gfk.com. No se ha usado ningún dato de ellos.
+**Validation question (check in January):** Do retargeted visitors who see the B Corp trust line buy at a higher rate than retargeted visitors who see a product-only ad? Compare over two weeks with the same budget on each version.
 
-Prepared with Claude (Anthropic) agents; reviewed by <nombres del grupo>.
+---
+
+## Insight 3: In January, after the gift season, a buyer is more willing to buy one durable, well-designed piece for themselves than to buy more clothes, and Ecoalf's story fits that mindset.
+
+**Evidence**
+- The brand's own business problem: interest in Ecoalf appears around gift season, and the task is to turn it into first purchases from new customers. Source: brand/BRAND.md, section 2 (the team's brief, not an external statistic).
+- The audience is defined as willing to pay more for durable, well-designed clothes. Source: brand/BRAND.md, section 2.
+- After the December gift season, people who discovered Ecoalf as a gift (their own or someone else's) have already seen the brand and are more open to buying for themselves. `(illustrative)`
+- January is a month when many Spanish shoppers are cautious about spending and about buying more things. `(illustrative)`
+
+**Implication for the January campaign**
+- Frame the message as "one piece that lasts", built on durability and quality, not on discounts. Discount and sale campaigns are out of scope because they undermine the quality positioning.
+- Do not use paid influencer deals (out of scope: no budget, and they could clash with an anti-overconsumption message).
+- Reserve part of the 3,000 euros (illustrative) for retargeting people who visited the site in December, since they already know the brand. For example, about one third for retargeting and two thirds for reaching new audiences `(illustrative)`.
+- Use the weeks in order: week 1 awareness of the Hilo del Mar story, weeks 2 and 3 conversion with the trust line, week 4 reminder to people who visited but did not buy.
+
+**Validation question (check in January):** What share of first purchases comes from people who had visited ecoalf.com or interacted with Ecoalf in December, compared with completely new visitors, and which group costs less per first purchase?
+
+---
+
+## Sources
+
+- ecoalf.com (homepage, About us, Fundacion Ecoalf), consulted 10 Dec 2026, as recorded in brand/BRAND.md.
+- brand/BRAND.md, the group's brief for Ecoalf (sections 1 to 4).
+- All other statements about shopper behaviour, fast fashion, Patagonia and the Spanish market are hypotheses marked `(illustrative)` and must be tested in January.
+
+Prepared with Claude (Anthropic) agents; reviewed by <names>.

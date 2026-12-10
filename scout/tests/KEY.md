@@ -1,6 +1,7 @@
-# KEY (do not open before scoring)
-X = S2
-Y = BASE
-Z = S1
+# KEY (do not open before the human judges have scored)
 
-Nota: reetiquetado el 10 dic 2026 porque el primer sorteo salió en orden (X=BASE, Y=S1, Z=S2). Las notas del juez se puntuaron con ese primer etiquetado y se han trasladado a cada condición.
+Shuffled on 10 Dec 2026 for the Ecoalf test.
+
+X = S1
+Y = BASE
+Z = S2
