@@ -1,74 +1,69 @@
-# Trabajo 1 · Investigación: por qué una agencia elegiría un instituto mediano
+# Trabajo 1 · Investigación: por qué una agencia contrataría a un instituto mediano
 
-**Marca:** IdeasActionLab (investigación de mercados) · **Mercado:** Europa · **Público:** agencias de publicidad y comunicación · **Objetivo:** al menos 10 leads nuevos, 3.000 euros, ejecución en enero (4 semanas).
+**Marca:** IdeasActionLab. **Mercado:** Europa. **Objetivo:** al menos 10 leads de agencias de publicidad y comunicación con 3.000 € en enero, durante 4 semanas.
 
-**Dato de partida de IdeasActionLab (única fuente propia):** el claim de la home es "Investigación de mercados ágil con precisión metodológica y resultados accionables" (https://www.ideasactionlab.com, consultado el 10 dic 2026). No hay más fuentes públicas sobre IdeasActionLab. Por eso toda la evidencia sobre agencias y sobre los institutos grandes va marcada **(ilustrativo)** hasta que se valide.
-
----
-
-## Insight 1 · La agencia compra respuesta a tiempo, no el estudio más grande
-
-**Insight:** La agencia contrata investigación para decidir algo con fecha (un pitch, una presentación de estrategia, un briefing), así que valora más la rapidez de respuesta que el tamaño del instituto.
-
-**Evidencia:**
-- Los plazos de una agencia los marca el calendario de su cliente, no el del proveedor (ilustrativo).
-- El claim de la web pone "ágil" en primer lugar y cierra con "resultados accionables". La agilidad es el atributo con el que la marca ya se presenta (fuente: ideasactionlab.com, 10 dic 2026).
-- Las agencias suelen encargar estudios con pocos días de margen antes de un pitch (ilustrativo).
-
-**Implicación para la campaña (10 leads, 3.000 euros):**
-- El mensaje principal es la agilidad, con el claim literal de la web como titular. No se promete ningún plazo concreto en días (regla de la marca).
-- Canal recomendado: LinkedIn de pago, segmentado por cargos de estrategia y cuentas en agencias europeas. Es el canal donde ese perfil decide, y las reglas de la marca descartan offline y TikTok.
-- KPI (R1): coste por lead = gasto en LinkedIn / leads cualificados; objetivo 300 euros por lead (ilustrativo), que corresponde a 10 leads con 3.000 euros.
-
-**Pregunta de validación (enero):** En las llamadas con los primeros leads, preguntar "¿cuándo necesitaste por última vez datos y qué te faltó: tiempo, detalle o presupuesto?". Si menos de la mitad cita el tiempo como freno, el insight no se sostiene y hay que cambiar el titular.
+**Nota de método.** No hay datos de clientes, de agencias ni de mercado sobre IdeasActionLab más allá de `brand/BRAND.md`. Los tres insights son hipótesis. Cada uno lleva su nivel de confianza y lo que haría falta para subirlo. No se compara a IdeasActionLab con Ipsos, GfK o Kantar en precio ni en calidad, porque no hay fuente que lo permita. El insight describe lo que valora la agencia, no una ventaja sobre nadie.
 
 ---
 
-## Insight 2 · La agencia necesita un informe que pueda usar delante de su cliente
+## Insight 1: la agencia compra investigación contra reloj, y la velocidad le importa más que el tamaño del proveedor
 
-**Insight:** Quien decide en la agencia no busca más datos, busca conclusiones en un formato que pueda llevar directamente a la reunión con su cliente.
-
-**Evidencia:**
-- Estrategia y cuentas deben justificar recomendaciones ante un tercero (el anunciante), por lo que piden claridad más que volumen (ilustrativo).
-- IdeasActionLab ofrece informes completos, detallados y en formatos fáciles para que el usuario tome decisiones (fuente: BRAND.md, sección 3, voz de marca). El claim añade "precisión metodológica" y "resultados accionables" (ideasactionlab.com, 10 dic 2026).
-- Un informe largo y difícil de reutilizar obliga a la agencia a rehacerlo para su cliente (ilustrativo).
-
-**Implicación para la campaña (10 leads, 3.000 euros):**
-- El gancho de captación es un ejemplo del formato de informe (extracto o plantilla en blanco, sin datos de ningún cliente), a cambio de datos de contacto. No se muestran resultados de estudios ni nombres de clientes sin permiso escrito.
-- Canal recomendado: landing page propia con formulario, alimentada desde el anuncio de LinkedIn. El presupuesto de la landing sale de los 3.000 euros ya asignados.
-- KPI (R1): conversión de landing = envíos del formulario / visitas únicas; objetivo 8 % (ilustrativo).
-
-**Pregunta de validación (enero):** A los leads que descarguen el ejemplo, preguntar qué parte reutilizarían tal cual con su cliente. Si menos de la mitad señala el resumen o las conclusiones y no los datos brutos, el mensaje debe pasar de "informe completo" a "datos de detalle".
+- **Insight:** una agencia contrata estudios para cerrar una propuesta o defender una decisión ante su cliente, así que valora más un proveedor que entra en su calendario que uno con más marca.
+- **Evidencia:**
+  - **Fuente nombrable:** el claim de la web de IdeasActionLab habla de "Investigación de mercados ágil con precisión metodológica y resultados accionables" (https://www.ideasactionlab.com, consultado el 10 dic 2026). Es el posicionamiento de la marca, no una prueba de lo que busca el cliente.
+  - **Ilustrativo:** (ilustrativo) los plazos de una agencia vienen del brief y de la fecha del pitch, no del calendario del instituto. No tengo fuente que cuantifique esos plazos.
+  - **Confianza: baja.** Es una sola fuente, y es de la propia marca.
+- **Implicación para la campaña (10 leads, 3.000 €):**
+  - **Mensaje:** el titular de los anuncios y de la landing es "agilidad" con el claim de la web, y la pieza muestra un recorrido "brief a decisión". Sin promesas de plazos, porque BRAND.md las prohíbe.
+  - **Canal:** el dinero va a LinkedIn y a búsqueda de pago dirigida a roles de estrategia y cuentas. No se usa TikTok ni medios offline, según BRAND.md.
+  - **KPI (R1):** coste por lead = gasto total / leads cualificados. Objetivo: 300 € por lead (ilustrativo), que sale de repartir los 3.000 € entre 10 leads, sin ser una promesa.
+- **Pregunta de validación (enero):** en la primera llamada con cada lead, preguntar "¿qué plazo tenía tu último estudio externo y qué lo hizo difícil?". Si al menos 5 de los primeros 10 leads citan el plazo o la rapidez como fricción, la hipótesis se sostiene.
 
 ---
 
-## Insight 3 · Un proveedor de tamaño mediano se percibe como más cercano y más fácil de dirigir
+## Insight 2: la agencia no compra datos, compra algo que pueda presentar a su cliente y sobre lo que se pueda decidir
 
-**Insight:** La agencia asocia al instituto mediano con un trato más directo y con más capacidad para alinearse con la decisión que tiene que tomar, algo que no siempre espera de un proveedor grande.
-
-**Evidencia:**
-- Es habitual que un encargo pequeño reciba menos prioridad en una organización grande (ilustrativo, sin fuente que podamos nombrar; a contrastar con lo que publican Ipsos, GfK y Kantar en https://www.ipsos.com, https://www.gfk.com y https://www.kantar.com).
-- El rigor y la practicidad son dos de los tres adjetivos de voz de IdeasActionLab (fuente: BRAND.md, sección 3), y el claim los respalda con "precisión metodológica" y "accionables" (ideasactionlab.com, 10 dic 2026).
-- Atención: este insight no debe formularse como comparación de precio o calidad con Ipsos, GfK o Kantar. Esa comparación está prohibida sin fuente (BRAND.md, sección 3).
-
-**Implicación para la campaña (10 leads, 3.000 euros):**
-- El mensaje habla de lo que ofrece IdeasActionLab (alinearse con la decisión que la agencia debe tomar), sin nombrar a los grandes ni decir que somos el instituto líder ni que lo hacemos todo.
-- Canal recomendado: email o mensaje directo a un máximo de 100 contactos de agencias europeas, construidos solo con información pública. El coste es mínimo y deja margen en los 3.000 euros para reforzar el canal que mejor funcione en la semana 2.
-- KPI (R1): tasa de respuesta = respuestas de agencias / mensajes enviados; objetivo 5 % (ilustrativo).
-
-**Pregunta de validación (enero):** En la primera conversación con cada lead, preguntar "¿qué te preocupa de contratar a un instituto grande o a uno mediano para este tipo de encargo?". Si ninguna agencia menciona cercanía, trato directo o adaptación a su decisión, el insight no se confirma y se retira del mensaje.
+- **Insight:** el entregable es lo que de verdad se compra, así que un informe completo, detallado y en formato fácil de usar pesa más que el nombre del instituto.
+- **Evidencia:**
+  - **Fuente nombrable:** BRAND.md describe la propuesta como "informes completos, detallados y en formatos fáciles para que el usuario tome decisiones". El claim de la web añade "resultados accionables" (https://www.ideasactionlab.com, 10 dic 2026).
+  - **Ilustrativo:** (ilustrativo) la agencia reutiliza los hallazgos en presentaciones a su propio cliente. No hay fuente externa que lo confirme.
+  - **Confianza: baja a media.** Son dos fragmentos de la misma marca que coinciden, pero ninguno es evidencia de demanda.
+- **Implicación para la campaña:**
+  - **Contenido:** el recurso de captación es un ejemplo de formato de informe con datos ficticios, marcado "(ilustrativo)". No se nombran clientes ni se enseñan resultados reales sin permiso escrito, según BRAND.md.
+  - **Formulario:** el imán de leads pide el mínimo de datos: rol, tipo de agencia y email corporativo.
+  - **KPI (R1):** tasa de conversión de la landing = leads / visitas a la landing. Objetivo: 3 % (ilustrativo). Con 3 %, hacen falta unas 333 visitas para 10 leads.
+- **Pregunta de validación (enero):** en la semana 2, hacer A/B de dos titulares, uno de "agilidad" y otro de "informe listo para decidir", y comparar la tasa de conversión. Si el segundo supera al primero por al menos 1 punto (ilustrativo), conviene mover el presupuesto hacia ese mensaje en las semanas 3 y 4.
 
 ---
 
-## Qué cambia en el mensaje si los tres se confirman
+## Insight 3: quien decide en la agencia busca un interlocutor que se alinee con la decisión que debe tomar, y no un proveedor genérico
 
-Titular único con el claim de la web ("Investigación de mercados ágil con precisión metodológica y resultados accionables") y tres pruebas: rapidez, informe reutilizable y trato directo. Ninguna promete número de leads, ROI, plazos ni precios.
+- **Insight:** estrategia y cuentas contratan a quien entiende qué decisión hay detrás de la pregunta, y eso se percibe antes en una conversación directa que en una marca grande.
+- **Evidencia:**
+  - **Fuente nombrable:** BRAND.md identifica al decisor en "estrategia, cuentas" y fija el rigor ("precisión metodológica") como parte de la voz de marca.
+  - **Ilustrativo:** (ilustrativo) un instituto mediano ofrece acceso directo a quien diseña el estudio. Es una suposición mía. No hay dato de IdeasActionLab que la respalde.
+  - **Confianza: baja.** Es la hipótesis menos respaldada de las tres.
+- **Implicación para la campaña:**
+  - **Segmentación:** se segmenta por cargo (estrategia, cuentas) y no por tamaño de agencia.
+  - **Oferta:** el llamado a la acción es "conversación de 20 minutos sobre tu próxima decisión", no "pide presupuesto".
+  - **Evitar:** no se usan frases como "somos los mejores" ni "lo hacemos todo". BRAND.md las excluye.
+  - **KPI (R1):** % de leads con rol de decisión = leads cuyo cargo es estrategia o cuentas / leads totales. Objetivo: 60 % (ilustrativo).
+- **Pregunta de validación (enero):** al cerrar cada llamada, preguntar "¿qué te habría hecho elegir a un instituto grande en vez de a nosotros?". Si 3 o más de los primeros 10 leads dan una razón distinta de la velocidad, el formato o la cercanía, el insight 3 no se sostiene y hay que reformularlo.
 
-## Sources
+---
 
-- IdeasActionLab, home y claim: https://www.ideasactionlab.com, consultado el 10 dic 2026.
-- Competidores, solo como referencia de contraste, sin comparación de precio o calidad: https://www.ipsos.com, https://www.gfk.com, https://www.kantar.com.
-- Voz de marca, restricciones y objetivo de campaña: brand/BRAND.md (documento interno del grupo).
-- Todo lo marcado (ilustrativo) carece de fuente nombrable y debe validarse en enero.
+## Lo que habría que subir de confianza antes de gastar
 
-Prepared with Claude (Anthropic) agents; reviewed by [nombres del grupo, pendiente de aprobación HITL].
+| Qué falta | Cómo conseguirlo (sin acceder a nada fuera del repositorio) |
+|---|---|
+| Voz real de agencias | 5 a 10 llamadas con agencias de la red del grupo, con la pregunta de ladder "¿por qué?" (5-why) en cada respuesta. Hay que buscar respuestas que contradigan estas hipótesis, no que las confirmen |
+| Datos de uso de los grandes institutos | Fuentes públicas de los competidores (Ipsos, GfK, Kantar), sin comparar precio ni calidad |
+| Evidencia propia de IdeasActionLab | Permiso escrito para citar algún caso real. Hasta entonces, solo contenido marcado (ilustrativo) |
+
+## Fuentes (Sources)
+
+- IdeasActionLab, web oficial, claim de la home: https://www.ideasactionlab.com (consultado el 10 dic 2026, según `brand/BRAND.md`).
+- `brand/BRAND.md` del grupo: objetivo, presupuesto, voz, claims prohibidos y canales fuera de alcance.
+- Competidores citados en BRAND.md: https://www.ipsos.com, https://www.kantar.com, https://www.gfk.com. No se ha usado ningún dato de ellos.
+
+Prepared with Claude (Anthropic) agents; reviewed by <nombres del grupo>.
