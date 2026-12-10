@@ -29,7 +29,7 @@ All steps are sequential: each agent reads the files of the agents before it (D4
 4. measurement-checker → `runs/<run>/measurement-checker.md`: one KPI per channel with formula and target marked (illustrative), and a claims table that traces every claim in steps 2 and 3 to BRAND.md or flags it for the brand owner.
 5. Orchestrator (`/run-campaign`) assembles `runs/<run>/CAMPAIGN-PLAN.md` without adding facts, and a blind copy `runs/<run>/blind/PLAN.md`.
 6. blind-judge → `runs/<run>/REVIEW.md`, scored against section 4.
-7. HUMAN GATE → `runs/<run>/GATE.md`: the brand owner (name to be filled by the group) writes `Decision: approve / revise / reject` and `Decided by:`. No agent fills it.
+7. HUMAN GATE → `runs/<run>/GATE.md`: the brand owner, Omar (exercise role), writes `Decision: approve / revise / reject` and `Decided by:`. No agent fills it.
 
 ## 4. Quality bar
 Each criterion scored 0-2 by blind-judge (maximum 10). Ship rule: total at least 70% (7/10) and no criterion at 0.
@@ -45,8 +45,8 @@ Autonomy for v1: draft only. No self-correction rounds; each agent runs once (on
 
 | Decision | Who | Never an agent because |
 |---|---|---|
-| Final campaign approval (GATE.md) | Brand owner: <name, to be filled by the group> | It commits the brand publicly |
-| Any environmental, B Corp or donation claim | Brand owner: <name, to be filled by the group> | Greenwashing and legal risk (BRAND.md section 3 and 5) |
+| Final campaign approval (GATE.md) | Brand owner: Omar (group member playing the brand owner role for this exercise; not the real Ecoalf owner) | It commits the brand publicly |
+| Any environmental, B Corp or donation claim | Brand owner: Omar (group member playing the brand owner role for this exercise; not the real Ecoalf owner) | Greenwashing and legal risk (BRAND.md section 3 and 5) |
 | Budget split between channels | The group: <names, to be filled by the group> | Real money and trade-offs; agents only propose a split marked (illustrative) |
 | Team design v1 | Chandine (approved 10 Dec 2026) | Logged in log/DECISIONS.md |
 | Rules moved to "Approved rules" in CLAUDE.md | A named person | D9 |
