@@ -1,6 +1,6 @@
-# Campaign plan · Ecoalf · launch-v1
+# Campaign plan · Ecoalf · launch-v1 (revision after blind review)
 
-Draft for people. Nothing in this file is published, sent or spent. Ecoalf facts come only from brand/BRAND.md (ecoalf.com, consulted 10 Dec 2026). Buyer evidence comes from runs/launch-v1/audience-researcher.md, including its confidence labels.
+Draft for people. Nothing in this file is published, sent or spent. Ecoalf facts come only from brand/BRAND.md (ecoalf.com, consulted 10 Dec 2026). Buyer types come from runs/launch-v1/audience-researcher.md, including its confidence labels. This revision changes the search and paid social copy, adds the gift-led paid social concept and renames email 3; the budget split and KPIs are unchanged.
 
 ## 1. Campaign idea and key message
 
@@ -48,26 +48,41 @@ The group decides the final split.
 
 ### 3.2 Paid social
 
-- **Buyer type:** urban professionals (primary, the strongest insight) and outdoor users (second ad set, Low confidence, to be tested).
+Two ad sets: fact-led (urban professionals, outdoor users) and gift-led (gift buyers).
+
+**Ad set A, fact-led**
+
+- **Buyer type:** urban professionals (primary, the strongest insight) and outdoor users (second variant, Low confidence, to be tested).
 - **Headline idea:**
-  - Urban professionals: "2,1 millones de kg de residuos recuperados del fondo del mar" with the plain line "Una parte, convertida en hilo."
+  - Urban professionals: "Más de 2,1 millones de kg de residuos recuperados del fondo del mar por Upcycling the Oceans, de la Fundación Ecoalf" with the plain line "Alrededor del 10% es plástico, convertido en el hilo Hilo del Mar."
   - Outdoor users: "Un abrigo con un dato que puedes comprobar" (a coat with a fact you can check), shown on a coat or footwear.
-- **Body idea:** a short carousel or video: the seabed project, then the yarn, then the product. Plain captions, no adjectives of superiority, and a link to the Ecoalf Foundation source so the fact can be checked. No performance or durability claims, since none are in BRAND.md. No comparison with Patagonia.
+- **Body idea:** a short carousel or video: the seabed project, then the yarn, then the product. Plain captions, no adjectives of superiority, and a link to the Ecoalf Foundation source so the fact can be checked. Never say or imply that the yarn is made entirely of ocean plastic. No performance or durability claims, since none are in BRAND.md. No comparison with Patagonia.
 - **Material featured:** Hilo del Mar yarn in coats and footwear.
 - **Source claim (BRAND.md):** "the Upcycling the Oceans project of the Ecoalf Foundation has recovered more than 2.1 million kg of waste from the seabed".
 - **Call to action:** "Ver cómo se hace" leading to the Hilo del Mar page.
 - **Test (insight 2, Low confidence):** compare click-to-product-page rate for the Hilo del Mar coat or footwear ad against a general brand ad in weeks 1 and 2.
 
+**Ad set B, gift-led**
+
+- **Buyer type:** gift buyers who did not buy in December, reached on paid social (a complement to email 1, for people not on the list). Audiences are built from the platforms' own interest and site-visitor options, with consent rules as the brand owner applies them; no personal data is handled by the team.
+- **Headline idea:** "Elegir con calma también es una forma de regalar" (choosing with care is also a way of giving).
+- **Body idea:** one image or short carousel: a Hilo del Mar accessory or coat, then one plain caption with the published fact: about 10% of the waste recovered from the seabed by the Upcycling the Oceans project of the Ecoalf Foundation is plastic, turned into the Hilo del Mar yarn. Tone is for someone choosing a gift for themselves or for another person, calm, no urgency, no mention of price, no discount, no stock or time pressure, no survey figures. A line on returns or exchanges appears only as a placeholder for brand owner text, and stays out of live ads until the owner supplies it.
+- **Material featured:** Hilo del Mar yarn in an accessory or coat.
+- **Source claim (BRAND.md):** "about 10% of it is plastic, turned into the 'Hilo del Mar' yarn for coats, footwear and accessories".
+- **Call to action:** "Ver accesorios y abrigos" leading to the matching category page.
+
 ### 3.3 Search
 
 - **Buyer type:** urban professionals checking whether Ecoalf is real (and outdoor users comparing options; no price or performance comparison is made).
-- **Headline idea:** "Ecoalf: hilo hecho con plástico del fondo del mar" and "Primera empresa de moda en España con certificación B Corp".
-- **Body idea:** two short descriptions: the published seabed fact, and the 2018 B Corp fact stated exactly as published. Nothing is added about what B Corp certification implies. Target brand terms, plus category terms such as sustainable coats and footwear. No competitor names in ad text.
+- **Headline idea:**
+  - Seabed fact: "Upcycling the Oceans (Fundación Ecoalf): alrededor del 10% de lo recuperado del mar es plástico, convertido en el hilo Hilo del Mar". The wording says only that about 10% of the recovered waste is plastic and becomes the yarn; it does not say the yarn is entirely ocean plastic. The group fits it to search character limits without changing the meaning (for example, headline: "Alrededor del 10% de lo recuperado del mar es plástico"; description: the rest).
+  - B Corp fact: "En 2018, Ecoalf fue la primera empresa de moda en España en obtener la certificación B Corp".
+- **Body idea:** two short descriptions: the published seabed fact (more than 2.1 million kg recovered by Upcycling the Oceans, of the Ecoalf Foundation, where "más de" is kept) and the 2018 B Corp fact stated as published. Nothing is added about what B Corp certification implies. Target brand terms, plus category terms such as sustainable coats and footwear. No competitor names in ad text.
 - **Material featured:** Hilo del Mar yarn (plastic recovered from the seabed) for coats and footwear.
 - **Source claim (BRAND.md):** "in 2018 Ecoalf became the first fashion company in Spain to earn B Corp certification".
 - **Call to action:** "Descubre Ecoalf" or "Ver abrigos y calzado" linking to the matching category page.
 
-Coverage: gift buyers (email), urban professionals (paid social, search), outdoor users (paid social second ad set, search).
+Coverage: gift buyers (email, paid social gift-led ad set), urban professionals (paid social fact-led ad set, search), outdoor users (paid social outdoor variant, search).
 
 ## 4. 4-week calendar for January
 
@@ -75,25 +90,26 @@ Weeks start Monday 4, 11, 18 and 25 January 2027 (assumes the first Monday after
 
 | Week | Email | Paid social | Search |
 |---|---|---|---|
-| 1 (4 Jan) | Build and test the email; send email 1 (the Hilo del Mar story) after the group's approval, on or after Reyes | Launch the fact-led ad set and the gift-led ad set at low daily budget; UTM tags on every ad | Launch brand and category terms; check search terms daily for irrelevant queries |
-| 2 (11 Jan) | Hold; read results from email 1 | Add the outdoor ad set (coat or footwear); compare with the general ad (insight 2 test) | Refine ad text using week 1 search terms |
+| 1 (4 Jan) | Build and test the email; send email 1 (the Hilo del Mar story) after the group's approval, on or after Reyes | Launch the fact-led ad set (A) and the gift-led ad set (B) at low daily budget; UTM tags on every ad | Launch brand and category terms; check search terms daily for irrelevant queries |
+| 2 (11 Jan) | Hold; read results from email 1 | Add the outdoor variant (coat or footwear) to ad set A; compare with the general ad (insight 2 test) | Refine ad text using week 1 search terms |
 | 3 (18 Jan) | Email 2 to non-openers and non-buyers with a different subject line (no urgency) | Move budget from the reserve to the best variant; replace weak creative | Move budget from the reserve to the best-performing terms |
-| 4 (25 Jan) | Final reminder email 3, a short story with product block; no countdown | Keep the best ad sets; stop the weakest | Hold the best terms; prepare the month-end summary for measurement-checker |
+| 4 (25 Jan) | Email 3, "the story in short": a brief version of the Hilo del Mar story with a product block; no countdown, no last-chance wording | Keep the best ad sets; stop the weakest | Hold the best terms; prepare the month-end summary for measurement-checker |
 
 Weekly check: every Friday the team reads results with the people responsible and decides changes. Budget moves need a person's approval.
 
 ## 5. Risks
 
-1. **Claims (greenwashing).** Risk: wording drifts beyond what ecoalf.com states, or implies the product has no impact. Avoidance: every ad uses only the figures and facts quoted in section 3; none of the forbidden phrases is used ("100% sustainable", "zero impact", "carbon neutral"); the B Corp line is quoted exactly; there is no unsourced price comparison; each asset has a person's sign-off on environmental and certification claims before it runs. Unverified Triodos figures and performance claims are not used in any copy.
-2. **Brand (voice and positioning).** Risk: January pushes toward discounts and urgency, which clash with the durability and anti-overconsumption positioning. Avoidance: no sale, percent-off offer, countdown or "only X left" anywhere; the tone is thoughtful, practical, earnest; January sales activity of other brands is ignored. The gift email speaks of choosing carefully, not buying more.
-3. **Execution.** Risk: small budget spread over three channels, thin early data (the outdoor insight has Low confidence and the buyer-type descriptions are working hypotheses), and dependency on items the brand owner must supply (returns text, a consented email list, working tracking). Avoidance: only two or three variants per channel; a reserve moved in week 3; the group decides the split; UTM tags set before launch; items from the brand owner are confirmed in week 0 and the placeholder lines stay out of live ads until then.
+1. **Claims (greenwashing).** Risk: wording drifts beyond what ecoalf.com states, or implies the product has no impact, or implies the yarn is entirely ocean plastic. Avoidance: every ad uses only the figures and facts quoted in section 3; the plastic fact is always worded as "about 10%" of the recovered waste; the 2.1 million kg figure always names Upcycling the Oceans and the Ecoalf Foundation and keeps "más de"; none of the forbidden phrases is used ("100% sustainable", "zero impact", "carbon neutral"); the B Corp line keeps 2018 and follows the source closely; there is no unsourced price comparison; each asset has a person's sign-off on environmental and certification claims before it runs. Unverified survey figures and performance claims are not used in any copy.
+2. **Brand (voice and positioning).** Risk: January pushes toward discounts and urgency, which clash with the durability and anti-overconsumption positioning. Avoidance: no sale, percent-off offer, countdown, "only X left" or last-chance wording anywhere, including email 3; the tone is thoughtful, practical, earnest; January sales activity of other brands is ignored. The gift email and the gift-led ad speak of choosing carefully, not buying more.
+3. **Execution.** Risk: small budget spread over three channels, thin early data (the outdoor insight has Low confidence and the buyer-type descriptions are working hypotheses), and dependency on items the brand owner must supply (returns text, a consented email list, working tracking, page URLs). Avoidance: only two or three variants per channel; a reserve moved in week 3; the group decides the split; UTM tags set before launch; items from the brand owner are confirmed in week 0 and the placeholder lines stay out of live ads until then.
 
 ## 6. Sources and assumptions
 
 Sources (all consulted 10 Dec 2026):
 1. brand/BRAND.md, ecoalf.com facts (homepage, About us, Fundación Ecoalf), consulted 10 Dec 2026: 2.1 million kg, about 10% plastic, Hilo del Mar yarn, B Corp in 2018.
 2. briefs/CAMPAIGN-BRIEF.md (run launch-v1).
-3. runs/launch-v1/audience-researcher.md (10 Dec 2026): insights, confidence labels and external sources (KPMG Barómetro Golden Quarter 24/25 and Milanuncios/Appinio, figures not verified in originals; two Complutense University studies, 2024; Triodos Bank 2024, unverified via search summary). Only the insight reasoning is used here; none of those figures appears in ad copy.
+3. runs/launch-v1/audience-researcher.md (10 Dec 2026): used for the three buyer types and confidence labels only. Its external survey and academic figures (KPMG, Milanuncios/Appinio, Complutense University, Triodos Bank) are not verified in the originals and none appears in ad copy or in this plan's reasoning as a fact.
+4. runs/launch-v1/measurement-checker.md and runs/launch-v1/REVIEW.md (10 Dec 2026): claims rows 19, 20, 21 and 31, the watch items and review fixes 2 and 3, applied in this revision.
 
 Assumptions (illustrative):
 - Budget split, channel shares and the 10% reserve are proposals.
@@ -102,6 +118,6 @@ Assumptions (illustrative):
 - Dates assume January 2027 weeks starting 4, 11, 18 and 25 January.
 - Insight 2 (outdoor users) is Low confidence; insights 1 and 3 are Medium.
 - Returns terms, product performance, durability and any donation or impact claim beyond BRAND.md are for the brand owner.
-- Spanish headlines are drafts for the group to review.
+- Spanish headlines are drafts for the group and the brand owner to review, including the translation of the BRAND.md facts and search character limits.
 
 Prepared with Claude (Anthropic) agents; reviewed by [names of the group to be added].
