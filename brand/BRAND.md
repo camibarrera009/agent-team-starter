@@ -26,7 +26,7 @@ Timing (launch window, seasonality): January, 4 weeks, right after the gift seas
 
 ## 3. Non-negotiables
 
-Voice in three adjectives, and one thing the brand would never say: honest, innovative and warm. The brand would never exaggerate its environmental impact or call itself perfect.
+Voice in three adjectives, and one thing the brand would never say: thoughtful, practical and earnest. The brand would never exaggerate its environmental impact or call itself perfect.
 
 Claims you must not make (legal, health, environmental, pricing): no impact figure that is not published on ecoalf.com; no "100% sustainable", "zero impact" or "carbon neutral" wording; no claim about B Corp certification beyond what the certification states; no unsourced price comparison with competitors.
 
