@@ -16,5 +16,6 @@ Notes on execution:
 - All steps completed first try; no retries. 4 subagent calls (3 specialists + blind-judge), all sonnet, sequential. Started 12:44, gate reached 12:50.
 - Revision 1 (requested in chat after the gate): researcher and planner revised in parallel (fixes 1 to 3 from the first REVIEW.md), checker re-checked, plan re-assembled, blind-judge re-scored. 4 more subagent calls, no retries. GATE.md not touched; the brand owner writes the decision.
 - Revision 2 (requested in chat): planner revised (labels, coat headline, search headlines), checker re-checked, plan re-assembled with numbering and cross-references tidied, blind-judge re-scored 9/10. 3 more subagent calls, no retries. GATE.md: only the evidence rows updated; Decision and Decided by left blank.
+- Evidence update (requested in chat): the group verified the Milanuncios/Appinio page; researcher and planner updated in parallel, checker re-checked, plan re-assembled, process text removed from the blind copy, blind-judge re-scored 9/10. 4 more subagent calls, no retries. GATE.md: only the evidence rows updated; Decision and Decided by left blank.
 
 Prepared with Claude (Anthropic) agents; reviewed by <names>.
