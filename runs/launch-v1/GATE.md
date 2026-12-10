@@ -26,7 +26,7 @@ For the brand owner to sign before anything is used (claims check, CAMPAIGN-PLAN
 - Rows 3 and 4 (Milanuncios figures) are no longer flagged: verified by the group, for team context only, not for customer-facing copy.
 - The budget split (1,500 / 1,100 / 400 euros, illustrative) is a proposal: the group decides it.
 
-Decision: approve / revise / reject
-Decided by:
+Decision: approve
+Decided by: Omar (brand owner role)
 
 Prepared with Claude (Anthropic) agents; reviewed by <names>.
