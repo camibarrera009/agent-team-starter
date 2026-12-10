@@ -63,14 +63,14 @@ Human scores are in and the key is open. The recommendations below are Claude's,
 
 | Skill | Recommendation (import / adapt / reject) | Reason | Approved by (name) |
 |---|---|---|---|
-| customer-research | adapt | +1 over BASE by the AI judge and -0.5 by the human judges, below the +2 threshold. Worth borrowing: confidence label per insight and the B2C source guide | pending (brand owner) |
-| icp-research | reject | -1 against BASE by both the AI judge and the human judges; its persona fields are B2B, so it does not fit a consumer brand | pending (brand owner) |
+| customer-research | adapt | +1 over BASE by the AI judge and -0.5 by the human judges, below the +2 threshold. Worth borrowing: confidence label per insight and the B2C source guide | Marta |
+| icp-research | reject | -1 against BASE by both the AI judge and the human judges; its persona fields are B2B, so it does not fit a consumer brand | Marta |
 | marketing-plan, analytics | <not tested> | The test task is job 1 | <pending> |
 | viral-growth-engine | reject | RED (prompt injection and data exfiltration attempt) | <pending> |
 
 Nothing has been imported to `.claude/skills/`.
 
 What we learned about scouting (two lines):
-<pending Stage 4>
+The AI judge and the human judges ranked the three outputs differently (X first for the AI judge, Y first for the humans), so one judge alone is not enough and the blind test with a BASE condition is what shows whether a skill adds anything. Neither tested skill beat BASE by the required 2 points, and the one skill that read well on paper (customer-research, 10/10 scorecard) gained only 1 point at most in the test, so stars and scorecards do not replace testing.
 
-Prepared with Claude (Anthropic) agents; reviewed by <names>.
+Prepared with Claude (Anthropic) agents; reviewed by Camila and Andrea (human judges), with the brand owner approval given by Marta.
