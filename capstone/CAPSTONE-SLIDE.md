@@ -29,4 +29,4 @@
 
 Sources: brand/BRAND.md (ecoalf.com, consulted 10 Dec 2026); design/DESIGN.md; runs/launch-v1/CAMPAIGN-PLAN.md, REVIEW.md and GATE.md; scout/SCOUT-REPORT.md.
 
-Prepared with Claude (Anthropic) agents; reviewed by: not yet reviewed by a person.
+Prepared with Claude (Anthropic) agents. Prepared by Camila; reviewer: Agathe (review pending until she has read the output).

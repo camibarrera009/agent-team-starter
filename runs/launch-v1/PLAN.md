@@ -19,4 +19,4 @@ Notes on execution:
 - Evidence update (requested in chat): the group verified the Milanuncios/Appinio page; researcher and planner updated in parallel, checker re-checked, plan re-assembled, process text removed from the blind copy, blind-judge re-scored 9/10. 4 more subagent calls, no retries. GATE.md: only the evidence rows updated; Decision and Decided by left blank.
 - Evidence correction (requested in chat): the group confirmed the 43% and 42% are reasons for reselling; researcher corrected insight 1, checker updated rows and removed changelog notes, plan re-assembled, blind-judge re-scored 9/10. 3 more subagent calls, no retries. GATE.md: only the evidence rows updated; Decision and Decided by left blank.
 
-Prepared with Claude (Anthropic) agents; reviewed by <names>.
+Prepared with Claude (Anthropic) agents. Prepared by Camila; reviewer: Agathe (review pending until she has read the output).

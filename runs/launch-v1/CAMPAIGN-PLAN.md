@@ -381,4 +381,4 @@ Assumptions (illustrative):
 - Search ad character limits (30 for headlines, 90 for descriptions) are those given in the task; the hand counts are to be re-checked in the ad platform, whose current limits the group confirms (illustrative).
 - The group's verification of the Milanuncios page is taken as recorded; if the group wants a second pair of eyes, it can re-check the figures in rows 3, 4 and 47 against the page.
 
-Prepared with Claude (Anthropic) agents; reviewed by: not yet reviewed by a person (the brand owner, Omar, reviews it at GATE.md).
+Prepared with Claude (Anthropic) agents. Prepared by Camila; reviewer: Agathe (review pending until she has read the output).

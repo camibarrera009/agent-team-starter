@@ -25,4 +25,4 @@ Top three fixes, in order:
 2. Make "un dato que puedes comprobar" workable before launch: confirm the source and product URLs and which products contain the yarn, and pin the search pairing so "Más de 2,1 millones de kg" and "alrededor del 10%" never show without Upcycling the Oceans.
 3. Source or drop the outdoor-user segment (reasoning only), and cut the duplicated research and claims text so the brand owner can review and sign the plan at the gate.
 
-Prepared with Claude (Anthropic) agents; reviewed by: not yet reviewed by a person.
+Prepared with Claude (Anthropic) agents. Prepared by Camila; reviewer: Agathe (review pending until she has read the output).
