@@ -1,34 +1,28 @@
-# REVIEW.md · launch-v1 (blind-judge), after the evidence update
+# REVIEW.md · launch-v1 (blind-judge), after the evidence correction
 
-Scored blind: runs/launch-v1/blind/PLAN.md (agent names and process text removed) against design/DESIGN.md section 4 and brand/BRAND.md. Judge: blind-judge subagent (sonnet), 10 Dec 2026. The judge was not shown earlier reviews. Earlier scores, in git history: 8/10, 8/10, 9/10.
+Scored blind: runs/launch-v1/blind/PLAN.md (agent names and process text removed) against design/DESIGN.md section 4 and brand/BRAND.md. Judge: blind-judge subagent (sonnet), 10 Dec 2026. The judge was not shown earlier reviews. Earlier scores, in git history: 8/10, 8/10, 9/10, 9/10.
 
-Change scored here: the Milanuncios/Appinio press release (07-01-2025) was opened and checked by a person in the group on 10 Dec 2026; its figures are now cited as verified. KPMG, Complutense, Triodos and Comillas remain unverified; the outdoor segment remains illustrative.
+Change scored here: the group confirmed on the original Milanuncios page that the 43% (did not fit or serve) and 42% (did not like, need or use it) are reasons for reselling a gift, among people who resold one, not reasons for returning. Insight 1 and every mention were corrected; 57% (ever returned a Christmas gift) and 69% (clothing's share of returned gifts) are unchanged. Checker changelog notes were removed.
 
 | Criterion | Score | Evidence |
 |---|---|---|
-| 1. Insight | 1 | Insight 2: "Reasoning only; no source used for this segment. (illustrative)" |
-| 2. Concepts | 2 | "Tone is calm, no urgency"; "no discount, no stock or time pressure" |
-| 3. Source | 2 | Each concept has "Material featured" and a quoted "Source claim (BRAND.md)" |
-| 4. KPIs | 2 | "paid social spend / first purchases... Target: 45 euros (illustrative)" |
-| 5. Claims | 2 | 47-row claims table; "12 FLAG for the brand owner"; "none found" forbidden |
+| 1. Insight | 1 | Lead insight 3 is "Low (0 verified sources; 3 unverified sources not counted)" |
+| 2. Concepts | 2 | "calm, no urgency"; "no mention of price, no discount, no stock or time pressure" |
+| 3. Source | 2 | Each concept lists "Material featured" and "Source claim (BRAND.md)" |
+| 4. KPIs | 2 | "paid social spend / first purchases... 45 euros (illustrative)"; last-click attribution stated |
+| 5. Claims | 2 | "47 claims checked; 12 FLAG for the brand owner"; "Forbidden-claims check: none found" |
 
-**Total: 9/10 (90%). Ship rule: PASS** (at least 70% and no criterion at 0). Criterion 1 is the weakest.
+**Total: 9/10 (90%). Ship rule: PASS** (above 70% and no criterion at 0).
 
-Why criterion 1 is not a 2:
-- All three insights are rated Low. Insight 3, the chosen one, has 0 verified sources; insight 1's single verified source is from an interested party (a resale platform); insight 2 has no source.
-- The insights are generic sustainability-sceptic and gift-return statements; the Ecoalf specificity comes from the proof points, not the insights.
-
-Other observations:
-- Forbidden claims handled carefully ("más de", "about 10%", "2018" kept; no impact figure beyond BRAND.md). Unverified figures kept out of customer copy.
-- Search character counts are within limits (hand counts; the plan asks for a re-check).
-- Dependencies BRAND.md does not cover are flagged: consented email list, web shop with new-customer flagging, which products contain the yarn.
-- The 43% and 42% reasons in insight 1 may be reasons for returning or for reselling; the plan admits it does not know, yet insight 1 says "returned".
-- Budget split and KPI targets (45 euros, 1.5%, 0.5%, 50 euros, about 60 first purchases) have no basis beyond being illustrative; the plan only partly says so.
-- Maker-and-checker process language and changelog notes remain in the assembled plan ("this checker", "Row numbers 1 to 46 are unchanged", "Closed items").
+Notes behind the scores:
+- Insight (1): three insights split by buyer type and honestly labelled Low. Insight 1 rests on one verified source from an interested party (a resale platform); insight 3, the one the campaign is built on, has no verified source; insight 2 is reasoning only. The Ecoalf-specific part sits in the proof points (2.1 million kg, Hilo del Mar, B Corp 2018), not in the insight; a competitor could copy the "one checkable fact" structure with its own facts.
+- No forbidden claims. Every figure in customer-facing copy (2.1 million kg, about 10%, 2018) comes from BRAND.md and keeps "más de" and "about".
+- Budget, KPI targets, the reserve and the thresholds are all marked (illustrative).
+- KPI arithmetic holds (1,500 / 45 is about 33; 3,000 / 50 is 60); no internal contradictions found. The plan is very long and repeats research and claims-check text.
 
 Top three fixes, in order:
-1. Replace or source insights 2 and 3 with a verified public source about Spanish buyers, or reword them openly as hypotheses to test.
-2. Correct insight 1 so the 43% and 42% reasons match what the Milanuncios page says (returning or reselling), and avoid "many" where that is inferred.
-3. Strip the maker-and-checker process language and changelog notes from the assembled plan, and state the budget and target assumptions once.
+1. Verify or replace the evidence behind insight 3 (Triodos and Complutense are unopened), adding a source specific to Ecoalf or to Spain's sustainable-fashion buyers, so the lead insight is not 0-verified and generic.
+2. Make "un dato que puedes comprobar" workable before launch: confirm the source and product URLs and which products contain the yarn, and pin the search pairing so "Más de 2,1 millones de kg" and "alrededor del 10%" never show without Upcycling the Oceans.
+3. Source or drop the outdoor-user segment (reasoning only), and cut the duplicated research and claims text so the brand owner can review and sign the plan at the gate.
 
 Prepared with Claude (Anthropic) agents; reviewed by: not yet reviewed by a person.
