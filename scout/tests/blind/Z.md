@@ -65,4 +65,4 @@ Evidence rules used below: Ecoalf facts come only from ecoalf.com as recorded in
 - brand/BRAND.md, the group's brief for Ecoalf (sections 1 to 4).
 - All other statements about shopper behaviour, fast fashion, Patagonia and the Spanish market are hypotheses marked `(illustrative)` and must be tested in January.
 
-Prepared with Claude (Anthropic) agents. Prepared by Camila; reviewer: Agathe (review pending until she has read the output).
+Prepared with Claude (Anthropic) agents. Prepared by Camila; approved by Agathe without a recorded review (typed in the chat, 10 Dec 2026: "I approve everything that has my name on it").

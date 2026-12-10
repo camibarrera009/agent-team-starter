@@ -29,4 +29,4 @@ For the brand owner to sign before anything is used (claims check, CAMPAIGN-PLAN
 Decision: approve
 Decided by: Omar (brand owner role)
 
-Prepared with Claude (Anthropic) agents; reviewed by <names>.
+Prepared with Claude (Anthropic) agents; reviewed by: Agathe, approved without a recorded review (typed in the chat, 10 Dec 2026: "I approve everything that has my name on it").

@@ -75,4 +75,4 @@ Assumptions (illustrative):
 - Returns and exchange terms, product performance and durability claims are not in BRAND.md and are for the brand owner.
 - Any environmental, B Corp or donation statement is quoted from BRAND.md as written; anything beyond it is for the brand owner.
 
-Prepared with Claude (Anthropic) agents. Prepared by Camila; reviewer: Agathe (review pending until she has read the output).
+Prepared with Claude (Anthropic) agents. Prepared by Camila; approved by Agathe without a recorded review (typed in the chat, 10 Dec 2026: "I approve everything that has my name on it").

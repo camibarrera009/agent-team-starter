@@ -129,4 +129,4 @@ Assumptions (illustrative):
 - Returns terms, product performance, durability and any donation or impact claim beyond BRAND.md are for the brand owner.
 - Spanish headlines are drafts for the group and the brand owner to review, including the translation of the BRAND.md facts; search character counts are hand counts to be re-checked.
 
-Prepared with Claude (Anthropic) agents. Prepared by Camila; reviewer: Agathe (review pending until she has read the output).
+Prepared with Claude (Anthropic) agents. Prepared by Camila; approved by Agathe without a recorded review (typed in the chat, 10 Dec 2026: "I approve everything that has my name on it").

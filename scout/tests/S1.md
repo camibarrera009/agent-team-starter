@@ -86,4 +86,4 @@ Total: 3,000 euros (illustrative).
 - `brand/BRAND.md`, the group's brand brief (audience, budget, timing, non-negotiables).
 - All other statements about consumers and competitors are marked (illustrative) and have no named source.
 
-Prepared with Claude (Anthropic) agents. Prepared by Camila; reviewer: Agathe (review pending until she has read the output).
+Prepared with Claude (Anthropic) agents. Prepared by Camila; approved by Agathe without a recorded review (typed in the chat, 10 Dec 2026: "I approve everything that has my name on it").
