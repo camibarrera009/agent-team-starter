@@ -1,0 +1,52 @@
+# Runs the ECOALF agent team inside GitHub Actions (manual trigger only).
+# Setup once: Settings > Secrets and variables > Actions > New repository secret
+#   CLAUDE_CODE_OAUTH_TOKEN  (subscription token)   or   ANTHROPIC_API_KEY  (API key)
+# Never put a key in a file of this repo.
+# Use: Actions tab > "Run ECOALF campaign" > Run workflow > choose a NEW run name (e.g. demo-v1).
+name: Run ECOALF campaign
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_name:
+        description: "New run name (letters, digits, dash). Do not reuse launch-v1."
+        required: true
+        default: "demo-v1"
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate run name
+        env:
+          RUN_NAME: ${{ inputs.run_name }}
+        run: |
+          [[ "$RUN_NAME" =~ ^[A-Za-z0-9-]{1,30}$ ]] || { echo "Invalid run name"; exit 1; }
+          [[ "$RUN_NAME" != "launch-v1" ]] || { echo "launch-v1 is the delivered run; choose another name"; exit 1; }
+
+      - uses: actions/checkout@v4
+
+      - name: Check repo level before the run
+        run: python3 tools/check_repo.py | tail -3
+
+      - name: Run the agent team (stops before the human gate)
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: "/run-campaign ${{ inputs.run_name }}"
+          claude_args: "--max-turns 40 --model sonnet"
+
+      - name: Save the run in the repo (drafts only; GATE.md stays for a person)
+        env:
+          RUN_NAME: ${{ inputs.run_name }}
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add "runs/$RUN_NAME" log || true
+          git diff --cached --quiet || git commit -m "Run $RUN_NAME (drafts; human gate pending)"
+          git push || true
