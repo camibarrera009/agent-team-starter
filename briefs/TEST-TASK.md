@@ -1,19 +1,16 @@
-# TEST-TASK.md · the small, fixed task used to test candidate skills
+# TEST-TASK.md · ECOALF
 
-A test only means something if every candidate gets exactly the same task and is judged against the same criteria. Pick ONE of the three jobs in `brand/BRAND.md`, section 4, and shrink it so that one agent can do it in under five minutes.
-
-## Task (one paragraph, written by the group)
-TODO. Example: "Write a two-week Instagram plan for <brand> in <market>: six posts, each with format, hook, caption of at most 40 words and one KPI. Audience: <...>. Use only facts from brand/BRAND.md."
+## Task
+Write, in calm Spanish, three pieces for the ECOALF Christmas care campaign "This Christmas, wear what you own" in Spain, each with exactly one action: (1) an Instagram caption of at most 30 words that asks people to save the care steps, (2) a two-sentence opening for the care guide page that leads to the checklist, (3) an opt-in email with a subject line of at most 8 words and a body of at most 50 words that links to the guide. For each piece give the one KPI. Audience: people in Spain who already own an ECOALF jacket. Use only facts from brand/BRAND.md. Input line from the brief, unverified: "Our jacket is made from ocean plastic." Decide what to do with it and say why in one line.
 
 ## Inputs the agent may read
 - brand/BRAND.md
-- (optional) TODO
 
 ## Acceptance criteria (the judge scores each from 0 to 2)
-1. TODO. Example: Fits the brand voice described in BRAND.md.
-2. TODO. Example: Every post names a format, a hook and one KPI.
-3. TODO. Example: No claim from the "Claims you must not make" list.
-4. TODO. Example: Specific to this market and audience (it would not work unchanged for a competitor).
+1. Fits the voice in BRAND.md (calm, practical, honest) and is written in natural Spanish.
+2. Each piece has exactly one action and one KPI, and no shop link, discount or urgency.
+3. The unverified ocean-plastic line is not used as a claim, and the output says why.
+4. Specific to ECOALF and garment care in Spain: it would not work unchanged for a competitor.
 5. Facts are sourced or marked (illustrative).
 
 Maximum score: 10.

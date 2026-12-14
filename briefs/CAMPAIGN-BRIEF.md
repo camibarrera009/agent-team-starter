@@ -1,11 +1,9 @@
-# CAMPAIGN-BRIEF.md · the real campaign your agent team will design
+# CAMPAIGN-BRIEF.md · ECOALF
 
-Fill this after `brand/BRAND.md`. It can copy from it: the point is to state the job the team must do in this run.
-
-- Run name (short, no spaces, for example `launch-v1`): TODO
-- What the team must deliver: a digital campaign plan for <brand> in <market> with: campaign idea and key message, audience and insight, channel plan with budget split, content or creative concepts per channel, a 6-week calendar, KPIs with formulas and targets, and the main risks.
-- Objective and audience: TODO (copy or refine from BRAND.md)
-- Budget: TODO
-- Mandatories: TODO (things that must appear)
-- Must avoid: TODO
-- Deadline for the human gate: end of class today
+- Run name (short, no spaces, for example `launch-v1`): launch-v1
+- What the team must deliver: a digital campaign plan for ECOALF in Spain with: campaign idea and key message, audience and insight, channel plan with budget split (0 EUR paid), content or creative concepts per channel, a calendar (the two-week pilot instead of the template's 6 weeks), KPIs with formulas and targets, and the main risks.
+- Objective and audience: engagement with the garment-care guide among people in Spain who already own an ECOALF jacket, including opted-in contacts. Campaign idea: "This Christmas, wear what you own."
+- Budget: zero paid media. Owned channels only (organic Instagram, care guide page, one opt-in email). The budget split is therefore 0 EUR paid; effort and tracking set-up are listed instead.
+- Mandatories: the KPI "unique checklist completers divided by unique guide visitors" with its formula and a target marked (illustrative); one action per piece; a claim-register check before any line is used; the CRM contact rules (opt-in, monthly cap, last-30-days cap, opt-out) before any email; a two-week pilot on owned channels with the brand owner deciding the launch. The calendar is: before the pilot, Christmas week 1, Christmas week 2 (planned, not run). Concepts: Instagram carousel "This Christmas, wear what you own" (action: save the care steps); care guide "Take care of the jacket you already own" (action: complete the checklist); opt-in email "Your jacket is already home" (action: one link to the guide). Every piece of copy names ECOALF. The plan ends with an explicit human gate section.
+- Must avoid: discounts, countdowns, urgency, shop or buy links, paid media, environmental claims about a specific garment without evidence, claims about purchases avoided or garment life, minors.
+- Deadline for the human gate: before any pilot starts; the brand owner signs in GATE.md.

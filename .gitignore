@@ -1,0 +1,5 @@
+scout/candidates/*
+!scout/candidates/.gitkeep
+__pycache__/
+.DS_Store
+.env
